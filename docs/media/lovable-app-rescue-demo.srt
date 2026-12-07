@@ -1,0 +1,66 @@
+1
+00:00:00,000 --> 00:00:02,900
+An AI builder made this app in 2 minutes.
+I attacked it as real users: 5 of 9 attacks blocked.
+
+2
+00:00:03,000 --> 00:00:09,000
+The attack check, over the real API:
+4 of the 9 attacks got through.
+
+3
+00:00:09,050 --> 00:00:13,950
+Where it broke: the AI-built app let 4 of 9 attacks through.
+A client could change the email staff see, or backdate a request.
+
+4
+00:00:14,125 --> 00:00:18,438
+The fixes: column-level permissions, a locked-down
+admin check, no rights for signed-out visitors, keys out of git.
+
+5
+00:00:18,500 --> 00:00:21,500
+AI triage for staff: signed out 401, client 403,
+staff 3 requests in 7.6 seconds.
+
+6
+00:00:21,583 --> 00:00:23,417
+The client called a checkout bug "normal".
+The AI said urgent: payments failing, orders being lost.
+
+7
+00:00:23,500 --> 00:00:25,100
+Two more requests triaged.
+Clients can read 0 triage rows.
+
+8
+00:00:25,150 --> 00:00:30,050
+The staff dashboard from the local run, 8 Nov 2026:
+the checkout bug sorted to the top as urgent.
+
+9
+00:00:30,217 --> 00:00:33,600
+63 automated tests, all passing in CI.
+
+10
+00:00:33,710 --> 00:00:36,745
+The same 9 attacks, run again.
+
+11
+00:00:36,800 --> 00:00:38,600
+9 of 9 blocked after the rescue.
+
+12
+00:00:38,650 --> 00:00:44,550
+Proven on a local run: 9 of 9 blocked, triage in 7.6 s, 63 tests.
+Not yet: deployed to a hosted project, or a client's own app.
+
+13
+00:00:44,650 --> 00:00:46,150
+Code and the before and after attack reports are on GitHub.
+Run on a local Supabase stack. Not deployed yet.
+
+14
+00:00:46,200 --> 00:00:47,850
+Synthetic AI Automation.
+New build every Tuesday and Thursday.
